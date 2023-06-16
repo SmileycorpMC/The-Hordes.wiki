@@ -8,24 +8,24 @@ Four example tables exist in the config tables folder.
 
 Default Script
 ```
-`{`
-	`"function": "hordes:set_spawntable",`
-	`"value": [`
-		`"hordes:default"`
-	`],`
-	`"conditions": []`
-`}`
+{
+	"function": "hordes:set_spawntable",
+	"value": [
+		"hordes:default"
+	],
+	"conditions": []
+}
 ```
 
 Random table scripts - this script will pick a random one of the listed tables to spawn, these tables are provided with the mod by default as examples.
 ```
-`{`
-	`"function": "hordes:set_spawntable",`
-	`"value": [`
-		`"hordes:skeletons",`
-                `"hordes:pillagers",`
-                `"hordes:mixed_mobs"`
-	`],`
-	`"conditions": []`
-`}`
+{
+	"function": "hordes:set_spawntable",
+	"value": [`
+		"hordes:skeletons",
+                "hordes:pillagers",
+                "hordes:mixed_mobs"
+	],
+	"conditions": []
+}
 ```
