@@ -1,5 +1,9 @@
 WIP Check back here, coming soon for conditions.
 
+For the hordes to work correctly, you must have a valid horde script file.
+
+Note: Do not delete the default table, even if you do not use it, your game will crash if there is an error with your scripts/tables and you do not have a bacup default table.
+
 Script files are located in /data/hordes/scripts and table files are located in /tables/hordes/tables,
 
 either in a datapack or in the hordes folder of the config directory
