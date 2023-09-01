@@ -1,5 +1,3 @@
-# Horde Scripts (Datapack support)
-
 Scripts are how the mod works out which type of horde to send on any given night. You can find them located at the `data/<identifier>/horde_scripts` folder in your datapack.
 
 You can have multiple scripts loaded in this folder and they will run sequantially in alphabetical order, with 1 allowed function per file.
