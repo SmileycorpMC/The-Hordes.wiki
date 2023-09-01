@@ -8,6 +8,7 @@ The default script, shown below will load the default table every time the mod t
 
 <details>
 <summary>Default Script</summary>
+
 ```
 {
 	"function": "hordes:set_spawntable",
@@ -17,6 +18,7 @@ The default script, shown below will load the default table every time the mod t
 	"conditions": []
 }
 ```
+
 </details>
 
 This simply sets the table to `hordes:default`.
