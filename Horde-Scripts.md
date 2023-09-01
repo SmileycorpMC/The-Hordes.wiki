@@ -7,7 +7,7 @@ If your script has an error in it, or there are no script files, an error messag
 The default script, shown below will load the default table every time the mod tries to start a horde event.
 
 <details>
-<summary> Default Script <\summary>
+<summary>Default Script</summary>
 ```
 {
 	"function": "hordes:set_spawntable",
@@ -17,7 +17,7 @@ The default script, shown below will load the default table every time the mod t
 	"conditions": []
 }
 ```
-<\details>
+</details>
 
 This simply sets the table to `hordes:default`.
 
