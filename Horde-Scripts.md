@@ -178,7 +178,7 @@ Comparison values are far more complicated than other conditions, taking 4 param
 
 Types, operations and values.
 
-#Types
+# Types
 
 The available types are `byte`, `short` , `int` , `long` , `float` , `double` , `string`, `boolean`.
 
@@ -188,7 +188,7 @@ Only `string` values need to be surrounded by quoutation marks `"`.
 
 The other types are mostly applicable to nbt values, and should use the type specified by that nbt value.
 
-#Operations
+# Operations
 
 Operations specify the type of comparison to use on the specified values.
 
@@ -206,7 +206,7 @@ Both of the above operations can be used for every data type, however those belo
 
 `>=` or greater than or equal checks if value1 is greater than value2, or if both values are the same.
 
-#Values
+# Values
 
 Values are potentially the most complicated parts of comparison conditions and have several forms.
 
