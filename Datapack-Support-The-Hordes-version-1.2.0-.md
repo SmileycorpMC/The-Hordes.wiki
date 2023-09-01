@@ -1,12 +1,14 @@
+## Introduction
+The hordes version 1.2.0+ now uses datapacks to configure various parts, either by editing the default datapack located at `config/hordes/data` in your current minecraft folder, or adding your own to your world.
+
+## Script Files
 WIP Check back here, coming soon for conditions.
 
 For the hordes to work correctly, you must have a valid horde script file.
 
 Note: Do not delete the default table, even if you do not use it, your game will crash if there is an error with your scripts/tables and you do not have a bacup default table.
 
-Script files are located in /data/hordes/scripts and table files are located in /tables/hordes/tables,
-
-either in a datapack or in the hordes folder of the config directory
+Script files are located in /data/hordes/scripts and table files are located in /tables/hordes/tables in a datapack.
 
 Four example tables exist in the config tables folder.
 
