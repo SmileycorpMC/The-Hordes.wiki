@@ -268,7 +268,37 @@ The following example shows a comparison condition that will pass if a player is
 
 </details>
 
+## Logical Conditions
+
+There are several logical conditions `hordes:and`, `hordes:nand`, `hordes:or`, `hordes:nor` and `hordes:xor`, these take a list of other conditions and apply those conditions with the specified logical operation.
 
 
+```
+{
+	"function": "hordes:set_spawntable",
+	"value": [
+		"hordes:mixed_mobs"
+	],
+	"conditions": {
+
+		"name": "hordes:or",
+		"value": [{
+			"name": "hordes:comparison",
+			"value": {
+				"type": "int",
+				"operation": ">=",
+				"value1": {
+					"name": "hordes:player_nbt",
+					"value": "XpLevel"
+				},
+				"value2": 15
+			}
+		}, {
+			"name": "hordes:biome",
+			"value": "minecraft:swamp"
+		}]
+	}
+}
+```
 
 
