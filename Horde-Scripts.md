@@ -9,7 +9,7 @@ If your script has an error in it, or there are no script files, an error messag
 The default script, shown below will load the default table every time the mod tries to start a horde event.
 
 <details>
-<summary>Default Script</summary>
+<summary>**Default Script**</summary>
 
 ```
 {
@@ -28,7 +28,7 @@ This simply sets the table to `hordes:default`.
 As you may notice the default table is contained in an array, you can place multiple tables in this array:
 
 <details>
-<summary>Example</summary>
+<summary>**Example**</summary>
 
 ```
 {
@@ -45,17 +45,17 @@ As you may notice the default table is contained in an array, you can place mult
 
 In the given example, any time the mod starts an event it will pick one of the listed tables at random, with an equal chance of each.
 
-## Functions
+# Functions
 
 Functions describe an operation that the mod will perform when trying to start a horde, or spawn horde waves,
 at the moment the only applicable function is `hordes:set_spawntable`, which will set the spawn table that will be used in a spawned horde event.
 
-## Conditions
+# Conditions
 
 Conditions are a set of comparisons, that will prevent a section of horde script from running if they are not met. Below is an example of a condition.
 
 <details>
-<summary>Example</summary>
+<summary>**Example**</summary>
 
 ```
 {
@@ -86,14 +86,14 @@ Conditions are usually comprised of two elements, `name` which is the name of th
 
 Below is a list of availiable conditions:
 
-### hordes:biome
+## hordes:biome
 `hordes:biome` is a condition that simply passes if the player is in a specified biome.
 It takes a biome's registry name in string format as a value.
 
 The below condition will pass if the player is in a swamp biome.
 
 <details>
-<summary>Example</summary> 
+<summary>**Example**</summary> 
 
 ```
 {
@@ -106,14 +106,14 @@ The below condition will pass if the player is in a swamp biome.
 
 This does not currently support tags, but will in future, so check the mod changelog when updating, or back here if you wnat to use tags here.
 
-### hordes:day
+## hordes:day
 
 `hordes:day` is a condition that pass if the current day is greater than the specified day in an integer format.
 
 The below condition will pass if the current day count is greater than 30.
 
 <details>
-<summary>Example</summary> 
+<summary>**Example**</summary> 
 
 ```
 {
@@ -124,7 +124,7 @@ The below condition will pass if the current day count is greater than 30.
 
 </details>
 
-### hordes:random
+## hordes:random
 
 `hordes:random` will only pass at a random chance equal to the specified decimal, with a value 1 or more being guaranteed.
 
@@ -148,7 +148,7 @@ The below condition will pass with a roughly 30% chance.
 NOTE: as of the moment this condition is currently bugged and will be fixed in the next update you can check [here](https://github.com/SmileycorpMC/The-Hordes/blob/1.18/src/main/java/net/smileycorp/hordes/common/hordeevent/data/conditions/RandomCondition.java) for the current logic, but the above behaviour will be corrected in future, and this message removed.
 
 
-### hordes:comparison
+## hordes:comparison
 `hordes:comparison` is probably the most useful condition, with the largest potential use cases, however it is one of the most complicated to use. 
 It takes two values and applying a specified comparison to them, if the comparison is true then the condition will pass.
 
@@ -179,7 +179,7 @@ Comparison values are far more complicated than other conditions, taking 4 param
 Types, operations and values.
 
 <details>
-<summary>**Types**</summary> 
+<summary>#Types</summary> 
 
 The available types are `byte`, `short` , `int` , `long` , `float` , `double` , `string`, `boolean`.
 
@@ -193,7 +193,7 @@ The other types are mostly applicable to nbt values, and should use the type spe
 
 
 <details>
-<summary>**Operations**</summary>
+<summary>#Operations</summary>
 
 Operations specify the type of comparison to use on the specified values.
 
@@ -214,7 +214,7 @@ Both of the above operations can be used for every data type, however those belo
 </details>
 
 <details>
-<summary>**Values**</summary>
+<summary>#Values</summary>
 
 Values are potentially the most complicated parts of comparison conditions and have several forms.
 
