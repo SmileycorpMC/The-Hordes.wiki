@@ -23,7 +23,10 @@ The default script, shown below will load the default table every time the mod t
 
 This simply sets the table to `hordes:default`.
 
-As you may notice the default table is contained in an array, you can place multiple tables in this array
+As you may notice the default table is contained in an array, you can place multiple tables in this array:
+
+<details>
+<summary>Example</summary>
 
 ```
 {
@@ -36,6 +39,9 @@ As you may notice the default table is contained in an array, you can place mult
 	"conditions": []
 }
 ```
+</details>
+
+In the given example, any time the mod starts an event it will pick one of the listed tables at random, with an equal chance of each.
 
 ## Functions
 
@@ -45,6 +51,10 @@ at the moment the only applicable function is `hordes:set_spawntable`, which wil
 ## Conditions
 
 Conditions are a set of comparisons, that will prevent a section of horde script from running if they are not met. Below is an example of a condition.
+
+<details>
+<summary>Example</summary>
+
 ```
 {
 	"function": "hordes:set_spawntable",
@@ -66,6 +76,8 @@ Conditions are a set of comparisons, that will prevent a section of horde script
 }
 ```
 
+</details>
+
 The above example will set the table to `hordes:mixed_mobs` if the player triggering the horde has 15 or more levels.
 
 Conditions are usually comprised of two elements, `name` which is the name of the condition, which can be found below and value, which contains all the data related to the condition.
@@ -76,7 +88,9 @@ Below is a list of availiable conditions:
 `hordes:comparison` is probably the most useful condition, with the largest potential use cases, however it is one of the most complicated to use. 
 It takes two values and applying a specified comparison to them, if the comparison is true then the condition will pass.
 
-Example
+<details>
+<summary>Example</summary> 
+
 ```
 {
 	"name": "hordes:comparison",
@@ -91,3 +105,5 @@ Example
 	}
 }
 ```
+
+</details>
