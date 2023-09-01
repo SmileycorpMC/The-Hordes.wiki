@@ -2,6 +2,9 @@ Horde tables can be found in the `data/<identifier>/tables` folder.
 
 Horde tables can be loaded via horde scripts, or specified as an argument if the horde is started via a command.
 
+If you loaded the mod prior to 1.2.0 and have a modified table in your config file, it will be copied into the default file upon starting a newer version.
+
+If your table is errored it will not load in the mod and the associated script files will error.
 
 Note: it's recommended not to edit the default table, and instead to add your own table and specify that in the horde script, as if there is an error, the mod will attempt to load the default table as a failsafe, and crash if it contains errors.
 
@@ -184,5 +187,23 @@ There are four examples provided in the mod by default:
 ```
 
 </details>
+
+In the examples provided above, you can see two different formats of adding entries to the table, which can be mixed and matched at will, and either can be used, being up to personal preference, which you would rather use.
+
+Firstly there is the single line entry, which is in the same format as the table in the config used to use, and is the only format used by the `hordes:default` table in the example.
+
+Using the following format `<entity>{<nbt (optional)>}-<weight>-<first_day>-<last_day>`.
+
+This format is identical to the other format in use, but condenses the entry down to one line.
+
+`entity` is the registry name of the entity you wish to spawn in the horde (the same name used with the /summon command)
+
+`weight` is the likelyhood of an entity apearing in a wave, with a higher number meaning more likely.
+
+`first_day` is the earliest day an entity can spawn in a horde.
+
+`last_day` is the latest day an entity can spawn in a horde, setting this to 0 will set no maximum day.
+
+`nbt` is optional additional nbt entities spawn with. Entities do not need an nbt entry if you do not want them to spawn with additional nbt data.
 
 
