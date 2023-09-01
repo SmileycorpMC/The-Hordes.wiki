@@ -8,4 +8,5 @@ Most datapack files use the json format, and I would recommend familiarizing you
 At some points in this wiki, you may see `<identifier>` listed, this is whatever folder you use for your custom datapack, which by default will be the mods id `hordes`.
 
 # Contents
-[1) Horde Scripts](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Scripts)
+[Horde Scripts](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Scripts-(Datapack-support)
+[Tables](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Tables-(Datapack-Support))
