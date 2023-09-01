@@ -9,7 +9,7 @@ If your script has an error in it, or there are no script files, an error messag
 The default script, shown below will load the default table every time the mod tries to start a horde event.
 
 <details>
-<summary>**Default Script**</summary>
+<summary>Default Script</summary>
 
 ```
 {
@@ -28,7 +28,7 @@ This simply sets the table to `hordes:default`.
 As you may notice the default table is contained in an array, you can place multiple tables in this array:
 
 <details>
-<summary>**Example**</summary>
+<summary>Example</summary>
 
 ```
 {
@@ -55,7 +55,7 @@ at the moment the only applicable function is `hordes:set_spawntable`, which wil
 Conditions are a set of comparisons, that will prevent a section of horde script from running if they are not met. Below is an example of a condition.
 
 <details>
-<summary>**Example**</summary>
+<summary>Example</summary>
 
 ```
 {
@@ -93,7 +93,7 @@ It takes a biome's registry name in string format as a value.
 The below condition will pass if the player is in a swamp biome.
 
 <details>
-<summary>**Example**</summary> 
+<summary>Example</summary> 
 
 ```
 {
@@ -113,7 +113,7 @@ This does not currently support tags, but will in future, so check the mod chang
 The below condition will pass if the current day count is greater than 30.
 
 <details>
-<summary>**Example**</summary> 
+<summary>Example</summary> 
 
 ```
 {
