@@ -1,6 +1,13 @@
 Horde tables can be found in the `data/<identifier>/tables` folder.
 
-There are four examples provided in the mod by default.
+Horde tables can be loaded via horde scripts, or specified as an argument if the horde is started via a command.
+
+
+Note: it's recommended not to edit the default table, and instead to add your own table and specify that in the horde script, as if there is an error, the mod will attempt to load the default table as a failsafe, and crash if it contains errors.
+
+An additional failsafe table will be included in future to prevent this issue.
+
+There are four examples provided in the mod by default:
 
 <details>
 <summary>hordes:default</summary>
@@ -179,4 +186,3 @@ There are four examples provided in the mod by default.
 </details>
 
 
-If your table is errored it will not load in the mod and the associated script files will error.
