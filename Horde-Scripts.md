@@ -60,9 +60,7 @@ Conditions are a set of comparisons, that will prevent a section of horde script
 ```
 {
 	"function": "hordes:set_spawntable",
-	"value": [
-		"hordes:mixed_mobs"
-	],
+	"value": "hordes:mixed_mobs",
 	"conditions": [{
 		"name": "hordes:comparison",
 		"value": {
@@ -272,15 +270,14 @@ The following example shows a comparison condition that will pass if a player is
 
 There are several logical conditions `hordes:and`, `hordes:nand`, `hordes:or`, `hordes:nor` and `hordes:xor`, these take a list of other conditions and apply those conditions with the specified logical operation.
 
+<details>
+<summary>Example</summary>
 
 ```
 {
 	"function": "hordes:set_spawntable",
-	"value": [
-		"hordes:mixed_mobs"
-	],
+	"value": "hordes:mixed_mobs",
 	"conditions": {
-
 		"name": "hordes:or",
 		"value": [{
 			"name": "hordes:comparison",
@@ -300,5 +297,6 @@ There are several logical conditions `hordes:and`, `hordes:nand`, `hordes:or`, `
 	}
 }
 ```
+</details>
 
 
