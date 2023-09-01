@@ -178,8 +178,7 @@ Comparison values are far more complicated than other conditions, taking 4 param
 
 Types, operations and values.
 
-<details>
-<summary>#Types</summary> 
+#Types
 
 The available types are `byte`, `short` , `int` , `long` , `float` , `double` , `string`, `boolean`.
 
@@ -189,11 +188,7 @@ Only `string` values need to be surrounded by quoutation marks `"`.
 
 The other types are mostly applicable to nbt values, and should use the type specified by that nbt value.
 
-</details>
-
-
-<details>
-<summary>#Operations</summary>
+#Operations
 
 Operations specify the type of comparison to use on the specified values.
 
@@ -211,10 +206,7 @@ Both of the above operations can be used for every data type, however those belo
 
 `>=` or greater than or equal checks if value1 is greater than value2, or if both values are the same.
 
-</details>
-
-<details>
-<summary>#Values</summary>
+#Values
 
 Values are potentially the most complicated parts of comparison conditions and have several forms.
 
@@ -257,7 +249,6 @@ Each nbt element in the compound structure should separated by `.` for defining 
 
 I'd recommend using an external program like [nbt explorer](https://github.com/jaquadro/NBTExplorer/releases) and/or the [minecraft wiki's nbt data pages](https://minecraft.fandom.com/wiki/NBT_format) to figure out which values you are trying to target.
 
-</details>
 
 
 
