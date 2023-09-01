@@ -6,7 +6,8 @@ If your script has an error in it, or there are no script files, an error messag
 
 The default script, shown below will load the default table every time the mod tries to start a horde event.
 
-Default Script
+<details>
+<summary> Default Script <\summary>
 ```
 {
 	"function": "hordes:set_spawntable",
@@ -16,6 +17,7 @@ Default Script
 	"conditions": []
 }
 ```
+<\details>
 
 This simply sets the table to `hordes:default`.
 
@@ -64,7 +66,26 @@ Conditions are a set of comparisons, that will prevent a section of horde script
 
 The above example will set the table to `hordes:mixed_mobs` if the player triggering the horde has 15 or more levels.
 
+Conditions are usually comprised of two elements, `name` which is the name of the condition, which can be found below and value, which contains all the data related to the condition.
+
 Below is a list of availiable conditions:
 
 ### hordes:comparison
-`hordes:comparison` is probably the most useful condition, with the largest potential use cases, simply taking two values and applying the specified comparison to them, if the comparison is true then the condition will pass.
+`hordes:comparison` is probably the most useful condition, with the largest potential use cases, however it is one of the most complicated to use. 
+It takes two values and applying a specified comparison to them, if the comparison is true then the condition will pass.
+
+Example
+```
+{
+	"name": "hordes:comparison",
+	"value": {
+		"type": "int",
+		"operation": ">=",
+		"value1": {
+			"name": "player_nbt",
+			"value": "XpLevel"
+		},
+		"value2": 15
+	}
+}
+```
