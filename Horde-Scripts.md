@@ -178,7 +178,7 @@ Comparison values are far more complicated than other conditions, taking 4 param
 
 Types, operations and values.
 
-# Types
+### Types
 
 The available types are `byte`, `short` , `int` , `long` , `float` , `double` , `string`, `boolean`.
 
@@ -188,7 +188,7 @@ Only `string` values need to be surrounded by quoutation marks `"`.
 
 The other types are mostly applicable to nbt values, and should use the type specified by that nbt value.
 
-# Operations
+### Operations
 
 Operations specify the type of comparison to use on the specified values.
 
@@ -206,7 +206,7 @@ Both of the above operations can be used for every data type, however those belo
 
 `>=` or greater than or equal checks if value1 is greater than value2, or if both values are the same.
 
-# Values
+### Values
 
 Values are potentially the most complicated parts of comparison conditions and have several forms.
 
@@ -240,14 +240,34 @@ There are two types of nbt values available `hordes:player_nbt` which will searc
 
 Each nbt element in the compound structure should separated by `.` for defining large structures, and the value will search for any values, with the specified name or a compound with a matching value in a field called `Name`.
 
+I'd recommend using an external program like [nbt explorer](https://github.com/jaquadro/NBTExplorer/releases) and/or the [minecraft wiki's nbt data pages](https://minecraft.fandom.com/wiki/NBT_format) to figure out which values you are trying to target.
+
+The final type of value is `hordes:player_pos`, which gets the player's coordinate on a specified axis.
+
+It will get the player's block position if the type `int` is used, or the player's actual position if any decimal type is used.
+
+The following example shows a comparison condition that will pass if a player is below y 60.
 
 <details>
 <summary>Example</summary>
 
+```
+{
+	"name": "hordes:comparison",
+	"value": {
+		"type": "int",
+		"operation": "<",
+		"value1": {
+			"name": "hordes:player_pos",
+			"value": "Y"
+		},
+		"value2": 60
+	}
+}
+```
+
 </details>
 
-
-I'd recommend using an external program like [nbt explorer](https://github.com/jaquadro/NBTExplorer/releases) and/or the [minecraft wiki's nbt data pages](https://minecraft.fandom.com/wiki/NBT_format) to figure out which values you are trying to target.
 
 
 
