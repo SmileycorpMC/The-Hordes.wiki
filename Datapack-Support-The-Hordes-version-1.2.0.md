@@ -11,3 +11,5 @@ At some points in this wiki, you may see `<identifier>` listed, this is whatever
 [Horde Scripts](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Scripts-(Datapack-support))
 
 [Tables](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Tables-(Datapack-Support))
+
+[Infection Entities and Cures](https://github.com/SmileycorpMC/The-Hordes/wiki/Infection-entities-and-cures-(Datapack-Support))
