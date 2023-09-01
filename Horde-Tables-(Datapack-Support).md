@@ -204,6 +204,9 @@ This format is identical to the other format in use, but condenses the entry dow
 
 `last_day` is the latest day an entity can spawn in a horde, setting this to 0 will set no maximum day.
 
-`nbt` is optional additional nbt entities spawn with. Entities do not need an nbt entry if you do not want them to spawn with additional nbt data.
+`nbt` is optional additional nbt entities spawn with. If your nbt data includes a quotation mark `"`, put a backslash `\` before it, or the table will error.
+
+Entities do not need an nbt entry if you do not want them to spawn with additional nbt data.
+
 
 
