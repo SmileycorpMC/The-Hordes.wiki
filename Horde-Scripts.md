@@ -31,7 +31,7 @@ As you may notice the default table is contained in an array, you can place mult
 ```
 {
 	"function": "hordes:set_spawntable",
-	"value": [`
+	"value": [
 		"hordes:skeletons",
                 "hordes:pillagers",
                 "hordes:mixed_mobs"
