@@ -1,14 +1,16 @@
 ## Introduction
-The hordes version 1.2.0+ now uses datapacks to configure various parts, either by editing the default datapack located at `config/hordes/data` in your current minecraft folder, or adding your own to your world.
+The hordes version 1.2.0+ now uses datapacks to configure various parts of the mod, either by editing the default datapack located at `config/hordes/data` in your current minecraft folder, or adding your own to your world.
 
-## Script Files
-WIP Check back here, coming soon for conditions.
+If you mess up the default datapack, or want to reset to default settings, make a backup of any important files stored in there, then delete the hordes folder from your config folder, and the mod will regenerate it on the next run.
 
-For the hordes to work correctly, you must have a valid horde script file.
+Most datapack files use the json format, and I would recommend familiarizing yourself with it and using the website [jsonlint](https://jsonlint.com/) to check syntax if you're ever unsure.
 
-Note: Do not delete the default table, even if you do not use it, your game will crash if there is an error with your scripts/tables and you do not have a bacup default table.
+At some points in this wiki, you may see `<identifier>` listed, this is whatever folder you use for your custom datapack, which by default will be the mods id `hordes`.
 
-Script files are located in /data/hordes/scripts and table files are located in /tables/hordes/tables in a datapack.
+## Horde Scripts
+Scripts are how the mod works out which type of horde to send on any given night. You can find them located at the `data/<identifier>/horde_scripts` folder in your datapack.
+
+The default table, shown below will load the default table every time the mod tries to start a horde event.
 
 Four example tables exist in the config tables folder.
 
@@ -23,7 +25,8 @@ Default Script
 }
 ```
 
-Random table scripts - this script will pick a random one of the listed tables to spawn, these tables are provided with the mod by default as examples.
+As you may notice the default table is contained in an array, you can place multiple tables in this array
+
 ```
 {
 	"function": "hordes:set_spawntable",
