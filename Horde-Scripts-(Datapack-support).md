@@ -141,9 +141,6 @@ The below condition will pass with a roughly 30% chance.
 
 </details>
 
-NOTE: as of the moment this condition is currently bugged and will be fixed in the next update you can check [here](https://github.com/SmileycorpMC/The-Hordes/blob/1.18/src/main/java/net/smileycorp/hordes/common/hordeevent/data/conditions/RandomCondition.java) for the current logic, but the above behaviour will be corrected in future, and this message removed.
-
-
 ## hordes:comparison
 `hordes:comparison` is probably the most useful condition, with the largest potential use cases, however it is one of the most complicated to use. 
 It takes two values and applying a specified comparison to them, if the comparison is true then the condition will pass.
