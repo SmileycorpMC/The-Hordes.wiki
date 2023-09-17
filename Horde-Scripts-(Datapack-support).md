@@ -2,7 +2,7 @@ Scripts are how the mod works out which type of horde to send on any given night
 
 You can have multiple scripts loaded in this folder and they will run sequantially in alphabetical order, with 1 allowed function per file.
 
-If your script has an error in it, or there are no script files, an error message will be printed in your latest.log and the table `hordes:default ` will be loaded instead.
+If your script has an error in it, or there are no script files, an error message will be printed in the latest.log file, as well as the hordes.log file and the table `hordes:fallback `, which only contains zombies wearing pumpkins will be loaded instead.
 
 The default script, shown below will load the default table every time the mod tries to start a horde event.
 
