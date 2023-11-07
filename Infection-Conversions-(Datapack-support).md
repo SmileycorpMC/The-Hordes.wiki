@@ -69,3 +69,37 @@ Below are the settings for the default datapack:
 ]
 ```
 </details>
+
+There are a few options here `entity` is the registry name of the entity that should be converted and `converts_to` is the name of teh entity it becomes after infection. 
+The registry name is the same name used in the hordes [table files](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Tables-(Datapack-Support)) and the [/summon command](https://minecraft.wiki/w/Commands/summon).
+
+`chance` is a decimal chance for the entity to gain the infected potion effect on being hit by an [infectious entity](https://github.com/SmileycorpMC/The-Hordes/wiki/Infection-entities-and-cures-(Datapack-Support)#infection-entities). With 0.25 being a 25% chance and 1.0 being 100%.
+
+`nbt` defines any custom nbt that the entity should spawn with.
+
+### Extra NBT values
+
+The hordes adds two unique nbt options used throughout this file:
+
+`texture` can be used to specify a unique texture mobs spawned with this nbt tag are given.
+
+`chat_name` changes the entities name in chat to the specified name, useful for hiding the fact that this isn't a custom entity in kill messages without forcing the mob to have a nametag.
+
+<details>
+<summary>Example</summary>
+
+```
+{
+		"entity": "minecraft:piglin_brute",
+		"converts_to": "minecraft:zombified_piglin",
+		"chance": 0.35,
+		"nbt": "{Attributes:[{Name:\"generic.max_health\",Base:50f}], texture:\"hordes:textures/entity/zombified_piglin_brute.png\", chat_name:\"entity.hordes.ZombifiedPiglinBrute.name\"}"
+	}
+```
+</details>
+
+In the example you can see that the zombified piglin brute is just a zombified piglin with it's texture set and an entry set in the lang file, both found in the `assets` folder of the attached resource pack, and it's health set to 50 to reflect the health of real piglin brutes.
+
+
+
+
