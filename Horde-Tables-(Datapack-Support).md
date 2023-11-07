@@ -1,8 +1,8 @@
-Horde tables can be found in the `data/<identifier>/tables` folder.
+Horde tables can be found in the `data/<identifier>/tables` folder in 1.2.X and `data/<identifier>/horde_data/tables` in 1.3.+.
 
 Horde tables can be loaded via horde scripts, or specified as an argument if the horde is started via a command.
 
-If you loaded the mod prior to 1.2.0 and have a modified table in your config file, it will be copied into the default file upon starting a newer version.
+If you loaded the mod prior to 1.2.0 and have a modified table in your config file, it will be copied into the default file upon starting a newer version. This is no longer the case as of 1.3.+;
 
 If your table is errored it will not load in the mod and the associated script files will error.
 
@@ -25,8 +25,8 @@ There are four examples provided in the mod by default:
 	"minecraft:zoglin-3-40-40",
 	"minecraft:zombified_piglin-10-40-0",
 	"minecraft:husk-25-50-0",
-	"minecraft:zoglin{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1}]}]}3-50-0",
-	"minecraft:zombie_horse{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1}]}]}3-50-0"
+	"minecraft:zoglin{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1}]}]}-3-50-0",
+	"minecraft:zombie_horse{Passengers:[{id:drowned,HandItems:[{id:trident,Count:1}]}]}-3-50-0"
 ]
 ```
 
