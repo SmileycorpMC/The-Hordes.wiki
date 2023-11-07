@@ -85,6 +85,8 @@ The hordes adds two unique nbt options used throughout this file:
 
 `chat_name` changes the entities name in chat to the specified name, useful for hiding the fact that this isn't a custom entity in kill messages without forcing the mob to have a nametag.
 
+These nbt options can be used at any point in entity nbt, and are not just restricted to conversions.
+
 <details>
 <summary>Example</summary>
 
