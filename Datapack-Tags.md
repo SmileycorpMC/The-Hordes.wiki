@@ -61,7 +61,7 @@ By default it contains both types of golden apple.
 
 </details>
 
-## Infection Immune Wearables
+## Infection Immune Wearables 1.3.2+
 
 The infection immune wearables can be found at `data/hordes/tags/items/infection_immune_wearables.json`.
 
