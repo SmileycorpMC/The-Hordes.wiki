@@ -33,6 +33,18 @@ There are four examples provided in the mod by default:
 </details>
 
 <details>
+<summary>hordes:drowned</summary>
+
+```
+[
+	"minecraft:drowned-40-0-20",
+	"minecraft:drowned{HandItems:[{id:trident,Count:1}]}-3-30-40"
+]
+```
+
+</details>
+
+<details>
 <summary>hordes:skeletons</summary>
 
 ```
