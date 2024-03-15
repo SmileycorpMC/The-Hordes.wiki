@@ -45,6 +45,7 @@ Functions describe an operation that the mod will perform when trying to start a
 }
 ```
 </details>
+
 `hordes:set_spawntable` sets the table of mobs to use for spawning a horde event.
 
 In the given example, there are several table, this means any time the mod starts an event and runs through this script, it will pick one of the listed tables, at random, with an equal chance for each.
@@ -80,6 +81,7 @@ In the given example, there are several table, this means any time the mod start
 }
 ```
 </details>
+
 `hordes:multiple` allows you to group multiple functions that will all trigger if the conditions are met, this works with `hordes:random` as well, so that all grouped functions are executed if the random condition passes.
 
 ## hordes:set_spawn_type (1.4.0+)
@@ -122,6 +124,7 @@ In the given example, there are several table, this means any time the mod start
 }
 ```
 </details>
+
 `hordes:set_spawn_type` sets which blocks horde mobs can spawn on. They won't always spawn on the allowed blocks, but the mod will try and prefer spawning on those blocks where possible.
 
 There are two different types of spawn types, presets and custom. 
@@ -158,6 +161,7 @@ Custom spawn types are formatted as in example 2 and 3, they must be formatted a
 }
 ```
 </details>
+
 `hordes:set_spawn_sound` sets the sound that plays each time a horde wave is spawned.
 
 In the example above, it sets the spawn sound to the horn sound used in village raids.
@@ -175,6 +179,7 @@ In the example above, it sets the spawn sound to the horn sound used in village 
 }
 ```
 </details>
+
 <details>
 <summary>Example 2</summary>
 
@@ -186,6 +191,7 @@ In the example above, it sets the spawn sound to the horn sound used in village 
 }
 ```
 </details>
+
 `hordes:set_start_message` sets the text that is sent to players when a horde event starts, correspondingly `hordes:set_end_message` sets the text sent when a horde event ends.
 
 Their value can either be text, or a translation key that corresponds to a value in a resource pack lang file.
@@ -203,6 +209,7 @@ Their value can either be text, or a translation key that corresponds to a value
 }
 ```
 </details>
+
 `hordes:set_spawn_duration` sets the length of a horde event in ticks.
 
 In the example above, it sets the length to 8000 ticks (400 seconds) or 1/3 of a minecraft day.
@@ -220,6 +227,7 @@ In the example above, it sets the length to 8000 ticks (400 seconds) or 1/3 of a
 }
 ```
 </details>
+
 `hordes:set_spawn_interval` sets how often waves spawn during a horde event.
 
 In the example above, it sets the length to 400 ticks between spawns (20 seconds).
@@ -237,6 +245,7 @@ In the example above, it sets the length to 400 ticks between spawns (20 seconds
 }
 ```
 </details>
+
 `hordes:set_spawn_amount` sets how many mobs spawn per wave. This bypasses the `hordeSpawnMultiplier` value in the config, but not the scaling down effect in multiplayer from `hordeMultiplayerScaling`.
 
 ## hordes:set_entity_speed (1.4.0+)
@@ -252,6 +261,7 @@ In the example above, it sets the length to 400 ticks between spawns (20 seconds
 }
 ```
 </details>
+
 `hordes:set_entity_speed` sets how quickly horde mobs move towards their tracked player.
 
 # Conditions
@@ -295,7 +305,7 @@ It takes a biome's registry name in string format as a value.
 The below condition will pass if the player is in a swamp biome.
 
 <details>
-<summary>Example</summary> 
+<summary>Example 1</summary> 
 
 ```
 {
@@ -306,7 +316,38 @@ The below condition will pass if the player is in a swamp biome.
 
 </details>
 
-This does not currently support tags, but will in future, so check the mod changelog when updating, or back here if you wnat to use tags here.
+**1.4.0+**
+<details>
+<summary>Example 2</summary>
+ 
+```
+{
+	"name": "hordes:biome",
+	"value": [
+		"#minecraft:is_ocean",
+		"#minecraft:is_river"
+	]
+}
+```
+
+</details>
+
+<details>
+<summary>Example 3</summary> 
+
+```
+{
+	"name": "hordes:biome",
+	"value": [
+		"#minecraft:is_badlands",
+		"minecraft:desert"
+	]
+}
+```
+
+</details>
+
+As of version 1.4.0+ biome tags can be used and biome conditions support a list of more than one allowed biome, and will pass if a player is in any of the supplied biomes or a biome listed on any of the supplied tags, biomes and tags can be mixed and matched.
 
 ## hordes:day
 
@@ -321,6 +362,24 @@ The below condition will pass if the current day count is greater than 30.
 {
 	"name": "hordes:day",
 	"value": 30
+}
+```
+
+</details>
+
+## hordes:local_difficulty (1.4.0+)
+
+`hordes:local_difficulty` is a condition that pass if the local difficulty multiplier of the current chunk is above the specified number.
+
+This multiplier is listed as clamped regional difficulty on the minecraft wiki and [you can find more about it here.](https://minecraft.wiki/w/Difficulty#Clamped_regional_difficulty).
+
+<details>
+<summary>Example</summary> 
+
+```
+{
+	"name": "hordes:local_difficulty",
+	"value": 0.6
 }
 ```
 
@@ -347,6 +406,25 @@ The below condition will pass with a roughly 30% chance.
 
 </details>
 
+## hordes:advancement (1.4.0+)
+
+`hordes:advancement` will pass if a player triggering a horde event has a specific advancement.
+
+The below example will pass if the player has the advancement for entering the nether.
+
+
+<details>
+<summary>Example</summary> 
+
+```
+{
+	"name": "hordes:advancement",
+	"value": "minecraft:nether/root"
+}
+```
+</details>
+
+
 ## hordes:comparison
 `hordes:comparison` is probably the most useful condition, with the largest potential use cases, however it is one of the most complicated to use. 
 It takes two values and applying a specified comparison to them, if the comparison is true then the condition will pass.
@@ -358,20 +436,20 @@ It takes two values and applying a specified comparison to them, if the comparis
 {
 	"name": "hordes:comparison",
 	"value": {
-		"type": "int",
-		"operation": ">=",
+		"type": "boolean",
+		"operation": "==",
 		"value1": {
 			"name": "hordes:player_nbt",
-			"value": "XpLevel"
+			"value": "seenCredits"
 		},
-		"value2": 15
+		"value2": true
 	}
 }
 ```
 
 </details>
 
-This example as explained in an above section passes if the player's level is 15 or more.
+This example as explained in an above section passes if the player has jumped into the end portal after defeating the ender dragon.
 
 Comparison values are far more complicated than other conditions, taking 4 parameters as part of their value, broken down into three categories.
 
@@ -467,7 +545,33 @@ The following example shows a comparison condition that will pass if a player is
 
 </details>
 
-## Logical Conditions
+## hordes:not (1.4.0+)
+
+`hordes:not` inverts the value of a supplied condition, meaning the check will pass if the passed condition fails, and the check will fail if the supplied condition passes.
+
+<details>
+<summary>Example</summary>
+
+```
+{
+	"function": "hordes:set_spawntable",
+	"value": "hordes:mixed_mobs",
+	"conditions": {
+		"name": "hordes:not",
+		"value": {
+			"name": "hordes:biome",
+			"value": [
+				"#minecraft:is_ocean",
+				"#minecraft:is_river"
+			]
+		}
+	}
+}
+```
+
+</details>
+
+## Logical Conditions hordes:and, hordes:nand, hordes:or, hordes:nor and hordes:xor
 
 There are several logical conditions `hordes:and`, `hordes:nand`, `hordes:or`, `hordes:nor` and `hordes:xor`, these take a list of other conditions and apply those conditions with the specified logical operation.
 
@@ -500,4 +604,22 @@ There are several logical conditions `hordes:and`, `hordes:nand`, `hordes:or`, `
 ```
 </details>
 
+## gamestages:gamestage (1.4.0+)
 
+`gamestages:gamestage` is mod integration with [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) and will only work if Game Stages is installed, remove ir from your scripts if it is not.
+
+It will trigger if a player triggering a horde even has the specified game stage.
+
+The below example will pass if the player has the gamestage `"hard_mode"`.
+
+<details>
+<summary>Example</summary> 
+
+```
+{
+	"name": "gamestages:gamestage",
+	"value": "hard_mode"
+}
+```
+
+</details>
