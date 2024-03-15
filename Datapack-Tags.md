@@ -28,7 +28,8 @@ By default it contains all vanilla zombie mobs.
 		"minecraft:zombified_piglin",
 		"minecraft:zoglin",
 		"hordes:zombie_player",
-		"hordes:drowned_player"
+		"hordes:drowned_player",
+		"hordes:husk_player"
 	]
 }
 ```
@@ -60,4 +61,39 @@ By default it contains both types of golden apple.
 
 </details>
 
+## Husk Player Spawn Biomes (1.3.2 for Minecraft 1.20.1+)
 
+The husk player spawn biomes tag can be found at `data/hordes/tags/worldgen/biome/husk_player_spawn_biomes.json`.
+
+It contains a list of all biomes that husk players replace zombie players when spawned in.
+
+The list can contain the registry name of any biome, or a biome tag as defined by the tag format.
+
+By default it contains deserts, savannas and badlands.
+
+<details>
+<summary>Default</summary>
+
+```
+{
+  "values": [
+	"minecraft:desert",
+	"#minecraft:is_savanna",
+	"#minecraft:is_badlands"
+  ]
+}
+```
+
+</details>
+
+## Infection Immune Wearables
+
+The infection immune wearables can be found at `data/hordes/tags/items/infection_immune_wearables.json`.
+
+When an entity wears a full set of armour with this tag they cannot be infected.
+
+The list can contain the registry name of any item, or an entity tag as defined by the tag format.
+
+By default this tag is empty.
+
+This tag may be removed for a better more dynamic system in future, similar to the immunity items system.
