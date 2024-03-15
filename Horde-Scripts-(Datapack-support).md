@@ -1,9 +1,9 @@
 Scripts are how the mod works out which type of horde to send on any given night. You can find them located at the `data/<identifier>/horde_scripts` folder in your datapack in version 1.2.X and at `data/<identifier>/horde_data/scripts` in 1.3.+ folder in your datapack.
 
-You can have multiple scripts loaded in this folder and they will run sequentially in alphabetical order. Prior to 1.4.0 you could only have 1 function per file, now you can have multiple provided they are formatted in a json array format like this example:
+You can have multiple scripts loaded in this folder and they will run sequentially in alphabetical order. Prior to 1.4.0 you could only have 1 function per file, now you can have multiple provided they are formatted in a json array format like the default script in 1.4.1+
 
 <details>
-<summary>1.4.0 Multiple Function Scripts</summary>
+<summary>Default Script 1.4.1+</summary>
 
 ```
 [
@@ -15,21 +15,34 @@ You can have multiple scripts loaded in this folder and they will run sequential
         "conditions": []
     },
     {
-        "function": "hordes:set_spawntable",
+        "function": "hordes:multiple",
         "value": [
-            "hordes:mixed_mobs"
+            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:drowned"
+                ],
+                "conditions": []
+            },
+            {
+                "function": "hordes:set_spawn_type",
+                "value": "prefer_water",
+                "conditions": []
+            }
         ],
         "conditions": [
             {
-                "name": "hordes:comparison",
+                "name": "hordes:biome",
+                "value": "#minecraft:is_ocean"
+            },
+            {
+                "name": "hordes:not",
                 "value": {
-                    "type": "boolean",
-                    "operation": "==",
-                    "value1": {
-                        "name": "hordes:player_nbt",
-                        "value": "seenCredits"
-                    },
-                    "value2": true
+                    "name": "hordes:biome",
+                    "value": [
+                        "minecraft:frozen_ocean",
+                        "minecraft:deep_frozen_ocean"
+                    ]
                 }
             }
         ]
@@ -44,7 +57,7 @@ You can have multiple scripts loaded in this folder and they will run sequential
 The default script, shown below will load the default table every time the mod tries to start a horde event.
 
 <details>
-<summary>Default Script</summary>
+<summary>Default Script (Pre 1.4.1)</summary>
 
 ```
 {
@@ -99,7 +112,7 @@ In the given example, there are several table, this means any time the mod start
 		{
 			"function": "hordes:set_spawntable",
 			"value": [
-				"hordes:ocean_mobs"
+				"hordes:drowned"
 			],
 			"conditions": []
 		},
