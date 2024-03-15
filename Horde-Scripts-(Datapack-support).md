@@ -1,6 +1,43 @@
 Scripts are how the mod works out which type of horde to send on any given night. You can find them located at the `data/<identifier>/horde_scripts` folder in your datapack in version 1.2.X and at `data/<identifier>/horde_data/scripts` in 1.3.+ folder in your datapack.
 
-You can have multiple scripts loaded in this folder and they will run sequantially in alphabetical order, with 1 allowed function per file.
+You can have multiple scripts loaded in this folder and they will run sequentially in alphabetical order. Prior to 1.4.0 you could only have 1 function per file, now you can have multiple provided they are formatted in a json array format like this example:
+
+<details>
+<summary>1.4.0 Multiple Function Scripts</summary>
+
+```
+[
+    {
+        "function": "hordes:set_spawntable",
+        "value": [
+            "hordes:default"
+        ],
+        "conditions": []
+    },
+    {
+        "function": "hordes:set_spawntable",
+        "value": [
+            "hordes:mixed_mobs"
+        ],
+        "conditions": [
+            {
+                "name": "hordes:comparison",
+                "value": {
+                    "type": "boolean",
+                    "operation": "==",
+                    "value1": {
+                        "name": "hordes:player_nbt",
+                        "value": "seenCredits"
+                    },
+                    "value2": true
+                }
+            }
+        ]
+    }
+]
+```
+
+</details>
 
 **If your script has an error in it, or there are no script files, an error message will be printed in the latest.log file, as well as the hordes.log file and the table `hordes:fallback `, which only contains zombies wearing pumpkins will be loaded instead.**
 
