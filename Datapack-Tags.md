@@ -61,6 +61,18 @@ By default it contains both types of golden apple.
 
 </details>
 
+## Infection Immune Wearables
+
+The infection immune wearables can be found at `data/hordes/tags/items/infection_immune_wearables.json`.
+
+When an entity wears a full set of armour with this tag they cannot be infected.
+
+The list can contain the registry name of any item, or an entity tag as defined by the tag format.
+
+By default this tag is empty.
+
+This tag may be removed for a better more dynamic system in future, similar to the immunity items system.
+
 ## Husk Player Spawn Biomes (1.3.2 for Minecraft 1.20.1+)
 
 The husk player spawn biomes tag can be found at `data/hordes/tags/worldgen/biome/husk_player_spawn_biomes.json`.
@@ -86,14 +98,3 @@ By default it contains deserts, savannas and badlands.
 
 </details>
 
-## Infection Immune Wearables
-
-The infection immune wearables can be found at `data/hordes/tags/items/infection_immune_wearables.json`.
-
-When an entity wears a full set of armour with this tag they cannot be infected.
-
-The list can contain the registry name of any item, or an entity tag as defined by the tag format.
-
-By default this tag is empty.
-
-This tag may be removed for a better more dynamic system in future, similar to the immunity items system.
