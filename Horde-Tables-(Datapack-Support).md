@@ -220,5 +220,48 @@ This format is identical to the other format in use, but condenses the entry dow
 
 Entities do not need an nbt entry if you do not want them to spawn with additional nbt data.
 
+Additionally if you are using version 1.5.0+ there are two extra properties:
+`min_spawns` and `max_spawns`.
 
+Whenever a wave is determining which mobs to spawn it will first check each mobs `min_spawns` value and spawn that many of them.
+Then while it is spawning it will not spawn any more mobs if the amount of mob spawns is above` max_spawns` or `max_spawns` is 0.
 
+Both `min_spawns` and `max_spawns` are optional and will both default to 0 if they are not set, which effectively disables both values.
+
+<details>
+<summary>example</summary>
+
+```
+[
+	{
+		"entity": "minecraft:pillager",
+		"weight": 15,
+		"first_day": 0,
+		"last_day": 0
+	},
+	{
+		"entity": "minecraft:vindicator",
+		"weight": 10,
+		"first_day": 0,
+		"last_day": 0
+	},
+	{
+		"entity": "minecraft:ravager",
+		"weight": 1,
+		"first_day": 0,
+		"last_day": 0,
+		"min_spawns": 1,
+		"max_spawns": 1
+	},
+	{
+		"entity": "minecraft:witch",
+		"weight": 10,
+		"first_day": 0,
+		"last_day": 0,
+		"min_spawns": 1,
+		"max_spawns": 3
+	}
+]
+```
+
+The above example will always spawn 1 ravager and 1-3 witches per wave.
