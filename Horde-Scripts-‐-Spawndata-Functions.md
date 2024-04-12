@@ -26,40 +26,6 @@ Spawndata functions are applied when a horde event starts and last for the whole
 
 In the given example, there are several table, this means any time the mod starts an event and runs through this script, it will pick one of the listed tables, at random, with an equal chance for each.
 
-## hordes:multiple (1.4.0+)
-
-<details>
-<summary>Example</summary>
-
-```
-{
-	"function": "hordes:multiple",
-	"value": [
-		{
-			"function": "hordes:set_spawntable",
-			"value": [
-				"hordes:drowned"
-			],
-			"conditions": []
-		},
-		{
-			"function": "hordes:set_spawn_type",
-			"value": "prefer_water",
-			"conditions": []
-		}
-	],
-	"conditions": [
-		{
-			"name": "hordes:biome",
-			"value": "#minecraft:is_ocean"
-		}
-	]
-}
-```
-</details>
-
-`hordes:multiple` allows you to group multiple functions that will all trigger if the conditions are met, this works with `hordes:random` as well, so that all grouped functions are executed if the random condition passes.
-
 ## hordes:set_spawn_type (1.4.0+)
 
 <details>
