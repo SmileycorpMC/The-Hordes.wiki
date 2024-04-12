@@ -3,7 +3,7 @@ Scripts are how the mod works out which type of horde to send on any given night
 You can have multiple scripts loaded in this folder and they will run sequentially in alphabetical order. Prior to 1.4.0 you could only have 1 function per file, now you can have multiple provided they are formatted in a json array format like the default script in 1.4.1+
 
 <details>
-<summary>Default Script 1.4.1+</summary>
+<summary>Default Script 1.5.0+</summary>
 
 ```
 [
@@ -77,9 +77,9 @@ This simply sets the table to `hordes:default`.
 
 Functions describe an operation that the mod will perform when trying to start a horde, or spawn horde waves.
 
-There are two types of functions SpawnData and Spawn Event, these cannot be used in the same script files as each other  and trigger at different times.
+There are two types of functions [Spawndata](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Scripts-%E2%80%90-Spawndata-Functions) and [Spawn Event](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Scripts-%E2%80%90-Spawn-Event-Functions), these cannot be used in the same script files as each other  and trigger at different times.
 
-In addition there is the generic function hordes:multiple which can be used with either.
+In addition there is the generic function `hordes:multiple` which can be used with either.
 
 
 ## hordes:multiple (1.4.0+)
