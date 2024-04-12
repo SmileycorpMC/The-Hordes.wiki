@@ -6,8 +6,8 @@ The infection chance is multiplied one by one by the multiplier of each piece of
 
 For example using default values, a player in iron armour would have their infection chance multiplied by 0.9 for each piece of armour they are wearing.
 
-For one piece of iron armour their infection chance drops from 0.75 (75%) to 0.675 (67.5%).
-For wearing more armour it then multiplies again dropping to 0.6075, 0.54675 then 0.492075 for 2, 3 and 4 pieces respectively.
+For one piece of iron armour their infection chance drops from `0.75` (75%) to `0.675` (67.5%).
+For wearing more armour it then multiplies again dropping to `0.6075`, `0.54675` then `0.492075` for two, three and four pieces respectively.
 
 Immunity wearables are configured via datapack, and have two properties `item` this is the registry name of the item you wish to give give protection from infection, and `multiplier`, this is the percentage it reduces the infection chance by.
 
