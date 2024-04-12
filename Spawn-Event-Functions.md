@@ -1,4 +1,4 @@
-# Spawndata Functions (1.5.0+)
+# Spawn Event Functions (1.5.0+)
 
 Functions describe an operation that the mod will perform when trying to start a horde, or spawn horde waves.
 
