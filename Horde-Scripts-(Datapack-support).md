@@ -237,6 +237,38 @@ This multiplier is listed as clamped regional difficulty on the minecraft wiki a
 
 </details>
 
+## hordes:game_difficulty (1.5.0+)
+
+`hordes:game_difficulty` is a condition that passes if the game difficulty is equal to the specified difficuly.
+
+Acceped values are "easy", "medium", "hard" or numbers from 1-3 representing the same values in order.
+
+The following examples are functionally identical:
+
+<details>
+<summary>Example1</summary> 
+
+```
+{
+	"name": "hordes:game_difficulty",
+	"value": "hard"
+}
+```
+
+</details>
+
+<details>
+<summary>Example2</summary> 
+
+```
+{
+	"name": "hordes:game_difficulty",
+	"value": 3
+}
+```
+
+</details>
+
 ## hordes:random
 
 `hordes:random` will only pass at a random chance equal to the specified decimal, with a value 1 or more being guaranteed.
@@ -272,6 +304,33 @@ The below example will pass if the player has the advancement for entering the n
 {
 	"name": "hordes:advancement",
 	"value": "minecraft:nether/root"
+}
+```
+</details>
+
+## hordes:entity_type (1.5.0+)
+
+`hordes:entity_type` will pass if the entity type of the event is equal to the specified entity type.
+
+For Spawndata functions this will always be `minecraft:player` for Spawn Event functions this will be the registry name of the entity the horde is trying to spawn.
+
+The below example will replace 10% of spawned piglins in the horde with piglin brutes.
+
+<details>
+<summary>Example</summary> 
+
+```
+{	
+	"function": "hordes:set_entity_type",
+	"value": "minecraft:piglin_brute",
+	"conditions": [{
+		"name": "hordes:entity_type",
+		"value": "minecraft:piglin"
+	},
+	{
+		"name": "hordes:random",
+		"value": 0.1
+	}]
 }
 ```
 </details>
@@ -337,45 +396,7 @@ Both of the above operations can be used for every data type, however those belo
 
 ### Values
 
-Values are potentially the most complicated parts of comparison conditions and have several forms.
-
-The first type of value is a static value, which is a value that doesn't change and is specified in the condition.
-
-In the following example value2 is a static value.
-
-<details>
-<summary>Example</summary>
-
-```
-{
-	"name": "hordes:comparison",
-	"value": {
-		"type": "int",
-		"operation": ">=",
-		"value1": {
-			"name": "hordes:player_nbt",
-			"value": "XpLevel"
-		},
-		"value2": 15
-	}
-}
-```
-
-</details>
-
-The next type of value is an nbt value, which will search the specified nbt data structure for a specified value, in the above example `XpLevel` which corresponds to a player's current level.
-
-There are two types of nbt values available `hordes:player_nbt` which will search for values in the current player and `hordes:level_nbt`, which will search for values in the current world.
-
-Each nbt element in the compound structure should separated by `.` for defining large structures, and the value will search for any values, with the specified name or a compound with a matching value in a field called `Name`.
-
-I'd recommend using an external program like [nbt explorer](https://github.com/jaquadro/NBTExplorer/releases) and/or the [minecraft wiki's nbt data pages](https://minecraft.fandom.com/wiki/NBT_format) to figure out which values you are trying to target.
-
-The final type of value is `hordes:player_pos`, which gets the player's coordinate on a specified axis.
-
-It will get the player's block position if the type `int` is used, or the player's actual position if any decimal type is used.
-
-The following example shows a comparison condition that will pass if a player is below y 60.
+For more information on values check the values page, [here](Horde-Scripts-‐-Values).
 
 <details>
 <summary>Example</summary>
