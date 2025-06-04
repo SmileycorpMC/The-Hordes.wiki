@@ -70,7 +70,7 @@ Below are the settings for the default datapack:
 ```
 </details>
 
-There are a few options here `entity` is the registry name of the entity that should be converted and `converts_to` is the name of teh entity it becomes after infection. 
+There are a few options here `entity` is the registry name of the entity that should be converted and `converts_to` is the name of the entity it becomes after infection. 
 The registry name is the same name used in the hordes [table files](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Tables-(Datapack-Support)) and the [/summon command](https://minecraft.wiki/w/Commands/summon).
 
 `chance` is a decimal chance for the entity to gain the infected potion effect on being hit by an [infectious entity](https://github.com/SmileycorpMC/The-Hordes/wiki/Infection-entities-and-cures-(Datapack-Support)#infection-entities). With 0.25 being a 25% chance and 1.0 being 100%.
