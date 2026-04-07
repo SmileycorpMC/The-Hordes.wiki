@@ -69,7 +69,7 @@ The above example gives a stone sword to entities spawned.
 ```
 </details>
 
-`hordes:set_entity_x`, `hordes:set_entity_y` and `hordes:set_entity_z` all work identically, setting the spawn ccordinates of spawned entities.
+`hordes:set_entity_x`, `hordes:set_entity_y` and `hordes:set_entity_z` all work identically, setting the spawn coordinates of spawned entities.
 
 The above example sets the entities spawn position to the players y value.
 
