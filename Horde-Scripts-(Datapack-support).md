@@ -479,7 +479,7 @@ There are several logical conditions `hordes:and`, `hordes:nand`, `hordes:or`, `
 
 ## gamestages:gamestage (1.4.0+)
 
-`gamestages:gamestage` is mod integration with [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) and will only work if Game Stages is installed, remove ir from your scripts if it is not.
+`gamestages:gamestage` is mod integration with [Game Stages](https://www.curseforge.com/minecraft/mc-mods/game-stages) and will only work if Game Stages is installed, remove it from your scripts if it is not.
 
 It will trigger if a player triggering a horde even has the specified game stage.
 
