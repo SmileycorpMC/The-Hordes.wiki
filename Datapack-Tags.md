@@ -61,7 +61,7 @@ By default it contains both types of golden apple.
 
 </details>
 
-## Infection Immune Wearables 1.3.2 - 1.50
+## Infection Immune Wearables 1.3.2 - 1.4.0
 
 **This feature has been depricated as of 1.5.0 and replaced with the infection immunity table**
 
