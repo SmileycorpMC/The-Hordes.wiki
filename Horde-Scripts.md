@@ -197,3 +197,169 @@ The above example randomly sets the horde to either use the hordes:skeletons tab
 
 `hordes:weighted_random` allows you to define a set of functions that will be randomly selected from if the condition passes, at a set weight, similar to how horde tables or vanilla loot tables work.
 The above example randomly sets the horde to either use the hordes:skeletons table 6 out of 10 times or the hordes:illagers table and play the raid horn sound the other 4.
+
+### hordes:set_entity_nbt (spawndata only prior to 1.6.3)
+
+<details>
+<summary>Example </summary>
+
+```
+{
+	"function": "hordes:set_entity_nbt",
+	"value": "{HandItems:[{id:stone_sword,Count:1}]}",
+	"conditions": []
+}
+```
+</details>
+
+`hordes:set_entity_nbt` modifies the nbt of an entity, for spawn events this is the entity being spawned, for spawndata events this is always the player the horde is running for.
+
+The above example gives a stone sword to entities spawned.
+
+
+### hordes:set_player_nbt (1.6.3+)
+
+<details>
+<summary>Example </summary>
+
+```
+{
+	"function": "hordes:set_player_nbt",
+	"value": "{Fire:20}",
+	"conditions": []
+}
+```
+</details>
+
+`hordes:set_player_nbt` can modify the current player's nbt data,
+
+The above example sets the player on fire for 20 ticks.
+
+
+### hordes:set_variable (1.6.3+)
+
+<details>
+<summary>Example </summary>
+
+```
+{
+	"function": "hordes:set_variable",
+	"value": {
+		"type": "int",
+		"key": "phase",
+		"value": 3
+	}
+	"conditions": []
+}
+```
+</details>
+
+`hordes:set_variable` sets a variable to the current executing event, which can be read later during script execution.
+
+### hordes:call_script (1.6.3+)
+
+<details>
+<summary>Example </summary>
+
+```
+{
+	"function": "hordes:call_script",
+	"value": "hordes:set_drowned_wave",
+	"conditions": []
+}
+```
+</details>
+
+`hordes:call_script` runs another script file in the scripts folder before returning to the current script and continuing to execute it.
+The above example opens the script called `set_drowned_wave.json` in the scripts folder.
+
+### hordes:break(1.6.3+)
+
+<details>
+<summary>Example </summary>
+
+```
+{
+	"function": "hordes:multiple",
+	"value": [
+		{
+			"function": "hordes:set_spawntable",
+			"value": "hordes:skeletons",
+			"conditions": []
+		},
+		{
+			"function": "hordes:break",
+			"conditions": []
+		},
+		{
+			"function": "hordes:set_spawntable",
+			"value": "hordes:illagers",
+			"conditions": []
+		},
+	],
+	"conditions": []
+}
+```
+</details>
+
+`hordes:break` stops executing the current `hordes:multiple` function before the next function is called.
+The above example breaks out of the function after the spawntable is set to `hordes:skeletons` but before it gets reassigned.
+
+### hordes:return(1.6.3+)
+
+<details>
+<summary>Example </summary>
+
+```
+{
+	"function": "hordes:multiple",
+	"value": [
+		{
+			"function": "hordes:set_spawntable",
+			"value": "hordes:skeletons",
+			"conditions": []
+		},
+		{
+			"function": "hordes:return",
+			"conditions": []
+		},
+		{
+			"function": "hordes:set_spawntable",
+			"value": "hordes:illagers",
+			"conditions": []
+		},
+	],
+	"conditions": []
+}
+```
+</details>
+
+`hordes:break` stops executing the current script before the next function is called. This is best used with `hordes:call_script` to return to the original script early.
+The above example returns from the script after the spawntable is set to `hordes:skeletons` but before it gets reassigned.
+
+
+### hordes:cancel(1.6.3+)
+
+<details>
+<summary>Example </summary>
+
+```
+{
+	"function": "hordes:multiple",
+	"value": [
+		{
+			"function": "hordes:cancel",
+			"conditions": []
+		},
+		{
+			"function": "hordes:return",
+			"conditions": []
+		}
+	],
+	"conditions": []
+}
+```
+</details>
+
+`hordes:cancel` cancels the current executing event, for spawndata events this prevents the horde event from starting, for spawn entity events, this stops the entity from being spawned.
+This event does not return or break by itself, so it is recommended to usually include it in a `hordes:multiple` function with a `hordes:return` function if you don't want anything else in the script to be processed.
