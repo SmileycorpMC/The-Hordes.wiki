@@ -33,24 +33,6 @@ Spawn Event functions are applied when an entity is spawned in a horde. They are
 
 In the given example horde entities will be changed into a phantom if the player's y level is above 100 blocks.
 
-## hordes:set_entity_nbt
-
-<details>
-<summary>Example </summary>
-
-```
-{
-	"function": "hordes:set_entity_nbt",
-	"value": "{HandItems:[{id:stone_sword,Count:1}]}",
-	"conditions": []
-}
-```
-</details>
-
-`hordes:set_entity_nbt` modifies the nbt of entities before they spawn.
-
-The above example gives a stone sword to entities spawned.
-
 ## hordes:set_entity_x, hordes:set_entity_y and hordes:set_entity_z
 
 <details>
