@@ -193,7 +193,7 @@ The following example shows a comparison condition that will pass if the current
 ```
 {
     "function": "hordes:set_spawntable",
-    value": {
+    "value": {
         "name": "hordes:weighted_random",
         "value": [
             {
@@ -215,3 +215,75 @@ The following example shows a comparison condition that will pass if the current
 ```
 
 </details>
+
+## Unary Operation Values
+
+Unary operation values apply a specified function to a given value.
+
+<details>
+<summary>Example 1</summary>
+
+```
+{
+    "value": {
+        "name": "hordes:sin",
+        "value": 90
+    }
+}
+```
+
+</details>,
+
+
+<details>
+<summary>Example 2</summary>
+
+```
+{
+    "value": {
+        "name": "hordes:abs",
+        "value": -5
+    }
+}
+```
+
+</details>
+
+<details>
+<summary>Example 3</summary>
+
+```
+{
+    "value": {
+        "name": "hordes:floor",
+        "value": 35.772
+    }
+}
+```
+
+</details>
+
+
+The following is a list of all available unary operations:
+
+
+| Name               | Data Type  | Function                                                                                                                  |
+|--------------------|------------|---------------------------------------------------------------------------------------------------------------------------|
+| hordes:random      | int        | Returns a positive integer between 0 (inclusive) and the specified number (exclusive).                                    |
+| hordes:abs         | any number | Returns the absolute value of the given number, making it positive if it was negative before.                             |
+| hordes:round       | any number | Rounds the number to the nearest integer.                                                                                 |
+| hordes:floor       | any number | Rounds the number to the nearest integer below it.                                                                        |
+| hordes:ceil        | any number | Rounds the number to the nearest integer above it.                                                                        |
+| hordes:truncate    | any number | Discards all decimal places from the number. (Acts as floor for positive numbers and ceil for negative ones)              |
+| hordes:log         | any number | Returns the natural logarithm of the given number.                                                                        |
+| hordes:sin         | any number | Returns the sine of the given number.                                                                                     |
+| hordes:cos         | any number | Returns the cosine of the given number.                                                                                   |
+| hordes:tan         | any number | Returns the tangent of the given number.                                                                                  |
+| hordes:arcsin      | any number | Returns the inverse sine of the given number.                                                                             |
+| hordes:arccos      | any number | Returns the inverse cosine of the given number.                                                                           |
+| hordes:arctan      | any number | Returns the inverse tangent of the given number.                                                                          |
+| hordes:sinh        | any number | Returns the hyperbolic sine of the given number.                                                                          |
+| hordes:cosh        | any number | Returns the hyperbolic cosine of the given number.                                                                        |
+| hordes:tanh        | any number | Returns the hyperbolic tangent of the given number.                                                                       |
+| hordes:bitwise_not | int        | Converts the number into it’s binary representation, inverts the bits, then converts the new number back into an integer. |
+
