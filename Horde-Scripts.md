@@ -79,10 +79,11 @@ Functions describe an operation that the mod will perform when trying to start a
 
 There are two types of functions [Spawndata](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Scripts-%E2%80%90-Spawndata-Functions) and [Spawn Event](https://github.com/SmileycorpMC/The-Hordes/wiki/Horde-Scripts-%E2%80%90-Spawn-Event-Functions), these cannot be used in the same script files as each other  and trigger at different times.
 
-In addition there is the generic function `hordes:multiple` which can be used with either.
+In addition there are universal functions that can be used for either event.
 
+## Univeral Functions
 
-## hordes:multiple (1.4.0+)
+### hordes:multiple (1.4.0+)
 
 <details>
 <summary>Example</summary>
@@ -114,4 +115,85 @@ In addition there is the generic function `hordes:multiple` which can be used wi
 ```
 </details>
 
-`hordes:multiple` allows you to group multiple functions that will all trigger if the conditions are met, this works with `hordes:random` as well, so that all grouped functions are executed if the random condition passes.
+`hordes:multiple` allows you to group multiple functions that will all trigger if the conditions are met.
+The above example is taken from the default script, it sets the table to the hordes:drowned table and sets horde mobs to prefer spawning in water, if the player the horde starts on is in an ocean biome. 
+
+### hordes:random (1.6.3+)
+
+<details>
+<summary>Example</summary>
+
+```
+{
+	"function": "hordes:random",
+	"value": [
+		{
+			"function": "hordes:set_spawntable",
+			"value": "hordes:skeletons",
+			"conditions": []
+		},
+		{
+			"function": "hordes:multiple",
+			"value": [
+				{
+					"function": "hordes:set_spawntable",
+					"value": "hordes:illagers",
+					"conditions": []
+				},
+				{
+					"function": "hordes:set_spawn_sound",
+					"value": "event.raid.horn",
+					"conditions": []
+				}
+			],
+			"conditions": []
+		}
+	],
+	"conditions": []
+}
+```
+</details>
+
+`hordes:random` allows you to define a set of functions that will be randomly selected from if the condition passes.
+The above example randomly sets the horde to either use the hordes:skeletons table or the hordes:illagers table and play the raid horn sound.
+
+### hordes:weighted_random (1.6.3+)
+
+<details>
+<summary>Example</summary>
+
+```
+{
+	"function": "hordes:weighted_random",
+	"value": [
+		{
+			"function": "hordes:set_spawntable",
+			"value": "hordes:skeletons",
+			"conditions": []
+			"weight": 6
+		},
+		{
+			"function": "hordes:multiple",
+			"value": [
+				{
+					"function": "hordes:set_spawntable",
+					"value": "hordes:illagers",
+					"conditions": []
+				},
+				{
+					"function": "hordes:set_spawn_sound",
+					"value": "event.raid.horn",
+					"conditions": []
+				}
+			],
+			"conditions": [],
+			"weight": 4
+		}
+	],
+	"conditions": []
+}
+```
+</details>
+
+`weighted_random` allows you to define a set of functions that will be randomly selected from if the condition passes, at a set weight, similar to how horde tables or vanilla loot tables work.
+The above example randomly sets the horde to either use the hordes:skeletons table 6 out of 10 times or the hordes:illagers table and play the raid horn sound the other 4.
