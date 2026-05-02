@@ -266,6 +266,8 @@ Unary operation values apply a specified function to a given value.
 
 The following is a list of all available unary operations:
 
+<details>
+<summary>Table</summary>
 
 | Name               | Data Type  | Function                                                                                                                  |
 |--------------------|------------|---------------------------------------------------------------------------------------------------------------------------|
@@ -287,3 +289,4 @@ The following is a list of all available unary operations:
 | hordes:tanh        | any number | Returns the hyperbolic tangent of the given number.                                                                       |
 | hordes:bitwise_not | int        | Converts the number into it’s binary representation, inverts the bits, then converts the new number back into an integer. |
 
+</details>
