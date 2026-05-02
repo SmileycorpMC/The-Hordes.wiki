@@ -234,7 +234,7 @@ Unary operation values apply a specified function to a given value.
 }
 ```
 
-</details>,
+</details>
 
 
 <details>
@@ -319,7 +319,7 @@ Binary operation values apply a specified function to two given values.
 }
 ```
 
-</details>,
+</details>
 
 
 <details>
