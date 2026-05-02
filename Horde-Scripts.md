@@ -155,6 +155,7 @@ The above example is taken from the default script, it sets the table to the hor
 </details>
 
 `hordes:random` allows you to define a set of functions that will be randomly selected from if the condition passes.
+This function checks conditions and removes any functions who's conditions are not met before it rolls which function to run.
 The above example randomly sets the horde to either use the hordes:skeletons table or the hordes:illagers table and play the raid horn sound.
 
 ### hordes:weighted_random (1.6.3+)
@@ -196,6 +197,7 @@ The above example randomly sets the horde to either use the hordes:skeletons tab
 </details>
 
 `hordes:weighted_random` allows you to define a set of functions that will be randomly selected from if the condition passes, at a set weight, similar to how horde tables or vanilla loot tables work.
+This function checks conditions and removes any functions who's conditions are not met before it rolls which function to run.
 The above example randomly sets the horde to either use the hordes:skeletons table 6 out of 10 times or the hordes:illagers table and play the raid horn sound the other 4.
 
 ### hordes:set_entity_nbt (spawndata only prior to 1.6.3)
