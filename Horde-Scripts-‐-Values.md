@@ -227,7 +227,9 @@ Unary operation values apply a specified function to a given value.
 {
     "value": {
         "name": "hordes:sin",
-        "value": 90
+        "value": [
+			"name": "hordes:day"
+		]
     }
 }
 ```
@@ -256,7 +258,10 @@ Unary operation values apply a specified function to a given value.
 {
     "value": {
         "name": "hordes:floor",
-        "value": 35.772
+        "value": {
+			"name": "hordes:entity_nbt",
+			"value": "Attributes.minecraft:generic.attack_damage.Base"
+		}
     }
 }
 ```
@@ -288,5 +293,72 @@ The following is a list of all available unary operations:
 | hordes:cosh        | any number | Returns the hyperbolic cosine of the given number.                                                                        |
 | hordes:tanh        | any number | Returns the hyperbolic tangent of the given number.                                                                       |
 | hordes:bitwise_not | int        | Converts the number into it’s binary representation, inverts the bits, then converts the new number back into an integer. |
+
+</details>
+
+
+</details>
+
+## Binary Operation Values
+
+Binary operation values apply a specified function to two given values.
+
+<details>
+<summary>Example 1</summary>
+
+```
+{
+    "value": {
+        "name": "hordes:add",
+        "value1": {
+			"name": "hordes:get_variable",
+			"value": "phase"
+		},
+		"value2": 1
+    }
+}
+```
+
+</details>,
+
+
+<details>
+<summary>Example 2</summary>
+
+```
+{
+    "value": {
+        "name": "hordes:mod",
+        "value1": {
+			"name": "hordes:level_nbt",
+			"value": "Time"
+		},
+		"value2": 24000
+    }
+}
+```
+
+</details>
+
+
+The following is a list of all available unary operations:
+
+<details>
+<summary>Table</summary>
+
+| Name                        | Data Type  | Function                                                                                                                                     |
+|-----------------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| hordes:add                  | any number | Adds two values together.                                                                                                                    |
+| hordes:minus                | any number | Subtracts the second value from the first value.                                                                                             |
+| hordes:multiply             | any number | Multiplies two values together.                                                                                                              |
+| hordes:divide               | any number | Divides the first value by the second value.                                                                                                 |
+| hordes:mod                  | any number | Returns the remainder of the first value divided by the second value.                                                                        |
+| hordes:pow                  | any number | Returns the first value multiplied by itself an amount of times equal to the second value.                                                   |
+| hordes:bitwise_and          | int        | Returns a new number made of the binary bits between the two numbers that are the same.                                                      |
+| hordes:bitwise_or           | int        | Returns a new number made of the binary bits that are present in either number.                                                              |
+| hordes:bitwise_xor          | int        | Returns a new number made of the binary bits that are present in one number but not both.                                                    |
+| hordes:left_shift           | int        | Shifts the first number’s binary bits left by the second number, adding zeroes to the end.                                                   |
+| hordes:right_shift          | int        | Shifts the first number’s binary bits right by the second number, discarding the rightmost bits and copying the leftmost bit.                |
+| hordes:unsigned_right_shift | int        | Shifts the first number’s binary bits right by the second number, discarding the rightmost bits and replacing the leftmost bits with zeroes. |
 
 </details>
