@@ -116,6 +116,7 @@ In addition there are universal functions that can be used for either event.
 </details>
 
 `hordes:multiple` allows you to group multiple functions that will all trigger if the conditions are met.
+
 The above example is taken from the default script, it sets the table to the hordes:drowned table and sets horde mobs to prefer spawning in water, if the player the horde starts on is in an ocean biome. 
 
 ### hordes:random (1.6.3+)
@@ -155,7 +156,9 @@ The above example is taken from the default script, it sets the table to the hor
 </details>
 
 `hordes:random` allows you to define a set of functions that will be randomly selected from if the condition passes.
+
 This function checks conditions and removes any functions who's conditions are not met before it rolls which function to run.
+
 The above example randomly sets the horde to either use the hordes:skeletons table or the hordes:illagers table and play the raid horn sound.
 
 ### hordes:weighted_random (1.6.3+)
@@ -196,7 +199,8 @@ The above example randomly sets the horde to either use the hordes:skeletons tab
 ```
 </details>
 
-`hordes:weighted_random` allows you to define a set of functions that will be randomly selected from if the condition passes, at a set weight, similar to how horde tables or vanilla loot tables work.
+`hordes:weighted_random` allows you to define a set of functions that will be randomly selected from if the condition passes, at a set weight, similar to how horde tables or vanilla loot tables work, higher numbers are more likely to get chosen.
+
 This function checks conditions and removes any functions who's conditions are not met before it rolls which function to run.
 The above example randomly sets the horde to either use the hordes:skeletons table 6 out of 10 times or the hordes:illagers table and play the raid horn sound the other 4.
 
