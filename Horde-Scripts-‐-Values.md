@@ -2,7 +2,7 @@
 
 Values are potentially the most complicated parts of horde scripts and have several forms.
 
-They can be used anywhere where a "value" property is expected, this also applies for the "value1" and "value2" expected by "hordes:comparison" conditions and some of the below values.
+They can be used anywhere where a `"value"` property is expected, this also applies for the "value1" and "value2" expected by `hordes:comparison` conditions and some of the below values.
 
 ## Static Values
 
@@ -25,7 +25,7 @@ In the below example `"hordes:default"` is a static value.
 
 </details>
 
-In the following example 15 is a static value.
+In the following example `15` is a static value.
 
 <details>
 <summary>Example 2</summary>
