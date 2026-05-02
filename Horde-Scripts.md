@@ -277,6 +277,7 @@ The above example sets the player on fire for 20 ticks.
 </details>
 
 `hordes:call_script` runs another script file in the scripts folder before returning to the current script and continuing to execute it.
+
 The above example opens the script called `set_drowned_wave.json` in the scripts folder.
 
 ### hordes:break (1.6.3+)
@@ -309,6 +310,7 @@ The above example opens the script called `set_drowned_wave.json` in the scripts
 </details>
 
 `hordes:break` stops executing the current `hordes:multiple` function before the next function is called.
+
 The above example breaks out of the function after the spawntable is set to `hordes:skeletons` but before it gets reassigned.
 
 ### hordes:return (1.6.3+)
@@ -341,6 +343,7 @@ The above example breaks out of the function after the spawntable is set to `hor
 </details>
 
 `hordes:return` stops executing the current script before the next function is called. This is best used with `hordes:call_script` to return to the original script early.
+
 The above example returns from the script after the spawntable is set to `hordes:skeletons` but before it gets reassigned.
 
 
@@ -368,4 +371,5 @@ The above example returns from the script after the spawntable is set to `hordes
 </details>
 
 `hordes:cancel` cancels the current executing event, for spawndata events this prevents the horde event from starting, for spawn entity events, this stops the entity from being spawned.
+
 This event does not return or break by itself, so it is recommended to usually include it in a `hordes:multiple` function with a `hordes:return` function if you don't want anything else in the script to be processed.
