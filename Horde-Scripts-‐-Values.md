@@ -2,7 +2,7 @@
 
 Values are potentially the most complicated parts of horde scripts and have several forms.
 
-They can be used anywhere where a `"value"` property is expected, this also applies for the "value1" and "value2" expected by `hordes:comparison` conditions and some of the below values.
+They can be used anywhere where a `value` property is expected, this also applies for the `value1` and `value2` expected by `hordes:comparison` conditions and some of the below values.
 
 ## Static Values
 
@@ -109,7 +109,7 @@ The following example shows a comparison condition that will pass if a player is
 
 ## hordes:day (1.6.3+)
 
-`hordes day` gets the current horde event day, this is not the same as the game day and only reflects the horde event's internal day counter. (Note this is usually synced to player playtime unless the hordeEventByPlayerTime option is set to false in the config)
+`hordes:day` gets the current horde event day, this is not the same as the game day and only reflects the horde event's internal day counter. (Note this is usually synced to player playtime unless the hordeEventByPlayerTime option is set to false in the config)
 
 The following example shows a comparison condition that will pass if the event day is 20.
 
