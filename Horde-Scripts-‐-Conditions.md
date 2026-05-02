@@ -217,6 +217,26 @@ The below example will replace 10% of spawned piglins in the horde with piglin b
 ```
 </details>
 
+## hordes:is_called (1.6.3+)
+
+`hordes:is_called` will be true if the current script is being run via the `hordes:call_script` function and false otherwise.
+
+The below example will exit the script early if it was not called from another script.
+
+<details>
+<summary>Example</summary> 
+
+```
+{	
+	"function": "hordes:return",
+	"conditions": {
+		"name": "hordes:is_called",
+		"value": false
+	}
+}
+```
+</details>
+
 
 ## hordes:comparison
 `hordes:comparison` is probably the most useful condition, with the largest potential use cases, however it is one of the most complicated to use. 
