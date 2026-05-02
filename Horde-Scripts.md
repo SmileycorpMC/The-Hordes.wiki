@@ -273,7 +273,7 @@ The above example sets the player on fire for 20 ticks.
 `hordes:call_script` runs another script file in the scripts folder before returning to the current script and continuing to execute it.
 The above example opens the script called `set_drowned_wave.json` in the scripts folder.
 
-### hordes:break(1.6.3+)
+### hordes:break (1.6.3+)
 
 <details>
 <summary>Example </summary>
@@ -305,7 +305,7 @@ The above example opens the script called `set_drowned_wave.json` in the scripts
 `hordes:break` stops executing the current `hordes:multiple` function before the next function is called.
 The above example breaks out of the function after the spawntable is set to `hordes:skeletons` but before it gets reassigned.
 
-### hordes:return(1.6.3+)
+### hordes:return (1.6.3+)
 
 <details>
 <summary>Example </summary>
@@ -338,7 +338,7 @@ The above example breaks out of the function after the spawntable is set to `hor
 The above example returns from the script after the spawntable is set to `hordes:skeletons` but before it gets reassigned.
 
 
-### hordes:cancel(1.6.3+)
+### hordes:cancel (1.6.3+)
 
 <details>
 <summary>Example </summary>
