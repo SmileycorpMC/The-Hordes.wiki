@@ -195,5 +195,5 @@ The above example randomly sets the horde to either use the hordes:skeletons tab
 ```
 </details>
 
-`weighted_random` allows you to define a set of functions that will be randomly selected from if the condition passes, at a set weight, similar to how horde tables or vanilla loot tables work.
+`hordes:weighted_random` allows you to define a set of functions that will be randomly selected from if the condition passes, at a set weight, similar to how horde tables or vanilla loot tables work.
 The above example randomly sets the horde to either use the hordes:skeletons table 6 out of 10 times or the hordes:illagers table and play the raid horn sound the other 4.
