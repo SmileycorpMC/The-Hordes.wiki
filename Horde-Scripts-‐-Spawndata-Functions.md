@@ -221,3 +221,19 @@ If not set the mod will use the value set in hordes-common.toml.
 `hordes:set_entity_speed` sets how quickly horde mobs move towards their tracked player.
 
 If not set the mod will use the value 1.
+
+## hordes:add_reward_command (1.6.2+)
+
+<details>
+<summary>Example</summary>
+
+```
+{
+	"function": "hordes:add_reward_command",
+	"value": "/give @p diamond",
+	"conditions": []
+}
+```
+</details>
+
+`hordes:add_reward_command` adds a command to the current horde event that will be executed when it finishes.
