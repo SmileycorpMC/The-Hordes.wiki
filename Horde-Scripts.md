@@ -334,7 +334,7 @@ The above example breaks out of the function after the spawntable is set to `hor
 ```
 </details>
 
-`hordes:break` stops executing the current script before the next function is called. This is best used with `hordes:call_script` to return to the original script early.
+`hordes:return` stops executing the current script before the next function is called. This is best used with `hordes:call_script` to return to the original script early.
 The above example returns from the script after the spawntable is set to `hordes:skeletons` but before it gets reassigned.
 
 
