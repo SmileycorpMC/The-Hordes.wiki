@@ -185,7 +185,7 @@ Immunity wearables are configured via datapack, and have three properties:
 
 ### Operation
 
-'operation' defines the mode in which the attribute modifier is applied to the base attribute value.
+`operation` defines the mode in which the attribute modifier is applied to the base attribute value.
 
 There are three types of attribute modifier operations you can apply here: 
 | Operation            	| Description                                                                                                                                                                                                                                                                                                                                                                                                                                  	|
