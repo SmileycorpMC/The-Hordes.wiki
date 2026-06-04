@@ -181,7 +181,7 @@ Immunity wearables are configured via datapack, and have three properties:
 
 ### Protection
 
-`protection` is the amount armour protects by, which corresponds to the value of the modifier applied by wearing the armour.
+`protection` is the amount armour protects by, which corresponds to the value of the modifier applied by wearing the armour, corresponding to a protection percentage, for example '0.1' would be 10%.
 
 ### Operation
 
